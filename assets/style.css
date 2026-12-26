@@ -135,5 +135,3 @@ footer.site a { color: var(--muted); }
   h1 { font-size: 28px; }
   nav a { margin-left: 12px; }
 }
-
-.todo { background: var(--ember); color: #2C0F26; font-weight: 700; padding: 1px 8px; border-radius: 6px; }
